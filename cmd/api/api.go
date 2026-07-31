@@ -27,7 +27,7 @@ func (app *application) mount() *chi.Mux {
 
 	r.Route("/api/v1", func(r chi.Router) {
 		r.Get("/home", func(w http.ResponseWriter, r *http.Request) {
-			app.store.Posts.Create(nil)
+			app.store.Posts.Create(nil,nil)
 			w.Write([]byte("Hello, world!"))
 		})
 	})
